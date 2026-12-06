@@ -1,12 +1,16 @@
 
-name = input("Введите ваше имя: ")
-age = int(input("Введите ваш возраст: "))
-subject = input("Введите любимый предмет: ")
+number = int(input("Введите число: "))
 
-if age < 0:
-    print("Ошибка: возраст не может быть меньше 0")
-else:
-    years = 30 - age
+is_even = number % 2 == 0
+is_positive = number > 0
 
-    print(f"Привет, {name}! Тебе {age} лет. Твой любимый предмет — {subject}. До 30 лет осталось {years} лет.")
-
+if number == 0:
+    print("Число равно нулю")
+elif is_even and is_positive:
+    print("Чётное и положительное")
+elif is_even and number < 0:
+    print("Чётное и отрицательное")
+elif not is_even and is_positive:
+    print("Нечётное и положительное")
+elif not is_even and number < 0:
+    print("Нечётное и отрицательное")
